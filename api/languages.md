@@ -16,4 +16,9 @@
     "category": "Frontend",
     "image": "https://USERNAME.github.io/unlim-fake-api/images/javascript.webp"
   }
-]```
+]
+```
+
+```
+https://github.com/Dead-10ck/sample-api/api/languages
+```
