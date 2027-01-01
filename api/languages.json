@@ -4,20 +4,20 @@
     "name": "Python",
     "description": "A powerful programming language",
     "category": "Backend",
-    "image": "https://USERNAME.github.io/unlim-fake-api/images/python.webp"
+    "image": "https://github.com/Dead-10ck/sample-api/images/python.png"
   },
   {
     "id": 2,
     "name": "JavaScript",
     "description": "The language of the web",
     "category": "Frontend",
-    "image": "https://USERNAME.github.io/unlim-fake-api/images/javascript.webp"
+    "image": "https://github.com/Dead-10ck/sample-api/images/js.png"
   },
   {
     "id": 3,
     "name": "React",
     "description": "Single Page Application",
     "category": "Frontend",
-    "image": "https://USERNAME.github.io/unlim-fake-api/images/javascript.webp"
+    "image": "https://github.com/Dead-10ck/sample-api/images/react.png"
   }
 ]
