@@ -1,6 +1,6 @@
 # Whole Structure
 
-[Languages](./api/languages)
+[Languages](./api/languages.md)
 
 <!-- unlim-api/
 ├── languages.json
