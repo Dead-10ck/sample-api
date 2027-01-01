@@ -20,5 +20,5 @@
 ```
 
 ```
-https://github.com/Dead-10ck/sample-api/api/languages
+[https://github.com/Dead-10ck/sample-api/api/languages](https://raw.githubusercontent.com/Dead-10ck/sample-api/main/api/languages.json)
 ```
